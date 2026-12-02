@@ -1,27 +1,6 @@
 {
   "recordings": [
     {
-      "title": "PH - Train - 05-11-2026",
-      "videos": [
-        {
-          "name": "Johnny",
-          "url": "https://youtu.be/AbmU4SzCjgE"
-        },
-        {
-          "name": "Mell0w",
-          "url": "https://youtu.be/skcfCVMqDTA"
-        },
-        {
-          "name": "Aurelshan",
-          "url": "https://youtu.be/At9pH1lkBBc"
-        },
-        {
-          "name": "Hayox",
-          "url": "https://youtu.be/KprZFB1MFBs"
-        }
-      ]
-    },
-    {
       "title": "Train - LEX vs MixTeam",
       "videos": [
         {
@@ -55,6 +34,80 @@
         {
           "name": "Keke",
           "url": "https://youtu.be/tp_Vc9teSY0"
+        }
+      ]
+    },
+    {
+      "title": "LL Novembre - KAGE vs LEX",
+      "videos": [
+        {
+          "name": "Adento",
+          "url": "https://youtu.be/XEqjCrgmsEk"
+        },
+        {
+          "name": "Matrixx",
+          "url": "https://youtu.be/NZ3HrZ4mHJY"
+        },
+        {
+          "name": "Galgarion",
+          "url": "https://youtu.be/PXXWB_DvQ8Y"
+        },
+        {
+          "name": "Siirow",
+          "url": "https://youtu.be/OParzB3A2Hk"
+        },
+        {
+          "name": "Terial",
+          "url": "https://youtu.be/LftIa455XVw"
+        },
+        {
+          "name": "Syrox",
+          "url": "https://youtu.be/lYvPcSvK-Ks"
+        },
+        {
+          "name": "Mella",
+          "url": "https://youtu.be/-9xtoqh27cQ"
+        },
+        {
+          "name": "Destiny",
+          "url": "https://youtu.be/-L2AyJmojNU"
+        }
+      ]
+    },
+    {
+      "title": "LL Novembre - KAGE vs LEX",
+      "videos": [
+        {
+          "name": "Tatou",
+          "url": "https://youtu.be/-QltxfsminU"
+        },
+        {
+          "name": "Tovuc",
+          "url": "https://youtu.be/wWtfAlFz4_I"
+        },
+        {
+          "name": "Keke",
+          "url": "https://youtu.be/MS5_I2ddg9Y"
+        },
+        {
+          "name": "Little",
+          "url": "https://youtu.be/O_ccypXLstA"
+        },
+        {
+          "name": "Terial",
+          "url": "https://youtu.be/jfwLMNvESNM"
+        },
+        {
+          "name": "Syrox",
+          "url": "https://youtu.be/xZMPntriEiM"
+        },
+        {
+          "name": "Mella",
+          "url": "https://youtu.be/F78hDMTveQ0"
+        },
+        {
+          "name": "Destiny",
+          "url": "https://youtu.be/cOKm15d6AxM"
         }
       ]
     }
